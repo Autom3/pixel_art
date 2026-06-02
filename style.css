@@ -1,0 +1,100 @@
+:root {
+    --book-bg: #FFFAEE;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 1rem;
+    font-family: sans-serif;
+    background: #f3f3f3;
+}
+
+header {
+    margin-bottom: 1rem;
+}
+
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-bottom: 1rem;
+}
+
+.layout {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.canvas-container {
+    overflow: auto;
+    border: 1px solid #ccc;
+    background: var(--book-bg);
+    padding: 10px;
+}
+
+canvas {
+    touch-action: none;
+    display: block;
+}
+
+.sidebar {
+    min-width: 220px;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+#palette {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 1rem;
+}
+
+.color {
+    width: 32px;
+    height: 32px;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+
+.color.selected {
+    border-color: black;
+}
+
+.layer {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px;
+    border: 1px solid #ccc;
+}
+
+.layer.active {
+    background: #ddd;
+}
+
+button {
+    cursor: pointer;
+}
+
+.zoom-controls {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+@media (max-width: 700px) {
+    .layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        min-width: unset;
+    }
+}

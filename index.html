@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Book Pixel Art</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Minecraft Book Pixel Art</h1>
+</header>
+
+<div class="toolbar">
+    <button data-tool="pencil">✏ Pencil</button>
+    <button data-tool="eraser">🩹 Eraser</button>
+    <button data-tool="fill">🪣 Fill</button>
+    <button data-tool="picker">🎨 Picker</button>
+
+    <div class="zoom-controls">
+        <button id="zoomOut">-</button>
+        <span id="zoomValue">24</span>
+        <button id="zoomIn">+</button>
+    </div>
+</div>
+
+<div class="layout">
+
+    <div class="canvas-container">
+        <canvas id="canvas"></canvas>
+    </div>
+
+    <aside class="sidebar">
+
+        <h3>Layers</h3>
+
+        <div id="layers"></div>
+
+        <button id="addLayer">
+            + Layer
+        </button>
+
+        <hr>
+
+        <button id="undoBtn">Undo</button>
+        <button id="redoBtn">Redo</button>
+
+        <hr>
+
+        <button id="exportBtn">Export Book JSON</button>
+        <button id="shareBtn">Share</button>
+
+    </aside>
+
+</div>
+
+<h3>Palette</h3>
+<div id="palette"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
